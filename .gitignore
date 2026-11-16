@@ -1,0 +1,17 @@
+# ===== Keil MDK 编译产物（可由源码重新编译生成） =====
+MDK/output/
+MDK/list/
+MDK/build/
+MDK/bin/
+MDK/obj/
+MDK/out/
+
+# Keil 每台电脑/每个用户的界面状态（自动生成）
+MDK/*.uvguix.*
+
+# ===== EIDE 构建日志与本地上下文（保留 eide.yml 等工程配置） =====
+.eide/log
+.eide.usr.ctx.json
+
+# ===== 编辑器本地配置（保留 settings.json 共享配置） =====
+.vscode/launch.json
