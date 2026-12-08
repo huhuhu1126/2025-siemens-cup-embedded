@@ -18,7 +18,7 @@ int main(void)
     bsp_oled_init();
     bsp_gd25qxx_init();
     bsp_usart_init();
-    my_printf(DEBUG_USART, "====system init====\r\nDevice_ID:2025-CIMC-2025698338\r\n");
+    my_printf(DEBUG_USART, "====system init====\r\nDevice_ID:2025-CIMC\r\n");
 
     bsp_adc_init(); // 启用ADC初始化以获取电压值
     //bsp_dac_init();

@@ -87,6 +87,5 @@ mindmap
 
 ## 补充说明
 
-- 队伍编号：**2025698338**
 - PACK：CMSIS 5.8.0、GigaDevice `GD32F4xx_DFP`、`GorgonMeducer.perf_counter 2.3.3`
 - 仓库仅包含源码，`MDK/output/`、`MDK/list/` 等编译产物已通过 `.gitignore` 排除。
